@@ -158,8 +158,10 @@ textarea{padding:12px 14px;resize:vertical}
 .hook .snd .i-on,.hook .snd[aria-pressed="true"] .i-off{display:none}
 .hook .snd[aria-pressed="true"] .i-on{display:block}
 @media (max-width:760px){
-.withvid,.withvid.vleft{grid-template-columns:1fr;gap:28px}
-.withvid .hook{width:72%;max-width:300px;margin:0 auto;order:2}
+.vidsec{display:flex;flex-direction:column}
+.vidsec .withvid{display:contents}
+.vidsec>.eyebrow,.vidsec>h2{order:-2}
+.vidsec .hook{order:-1;width:72%;max-width:300px;margin:4px auto 32px}
 }
 </style>
 </head>
@@ -182,7 +184,7 @@ textarea{padding:12px 14px;resize:vertical}
   </div>
 
   <section aria-labelledby="how-title">
-    <div class="wrap">
+    <div class="wrap vidsec">
       <p class="eyebrow">How it works</p>
       <h2 id="how-title">Three steps to a plan for every payday</h2>
       <div class="withvid">
@@ -200,7 +202,7 @@ textarea{padding:12px 14px;resize:vertical}
   </section>
 
   <section aria-labelledby="finder-title">
-    <div class="wrap">
+    <div class="wrap vidsec">
       <p class="eyebrow">Extra paycheck finder</p>
       <h2 id="finder-title">When's your next extra paycheck?</h2>
       <div class="withvid vleft">
@@ -237,7 +239,7 @@ textarea{padding:12px 14px;resize:vertical}
   </section>
 
   <section aria-labelledby="cushion-title">
-    <div class="wrap">
+    <div class="wrap vidsec">
       <p class="eyebrow">Extra cash</p>
       <h2 id="cushion-title">Give yourself some cushion.</h2>
       <p class="lead sec-lead">Bills like gas and electric change every month. Budget a little high, and when a bill comes in under, CacheDay catches the difference as extra&nbsp;cash.</p>
